@@ -1,0 +1,2 @@
+-- Write this migration: add orders.currency (NOT NULL, no default) and fill it in for every
+-- existing order. The README has the rules.
